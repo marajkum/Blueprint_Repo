@@ -1,11 +1,11 @@
 :root {
-  --bg: #14141b;
-  --card: #1d1e29;
-  --text: #ecebf3;
-  --muted: #a3a3b5;
-  --accent: #a78bfa;
-  --warm: #ff9f7a;
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  --bg: #101714;
+  --card: #18211d;
+  --text: #e9f2ec;
+  --muted: #9db3a5;
+  --accent: #6ee79a;  /* the light green */
+  --warm: #f4d35e;    /* warm yellow, sits well next to green */
+  font-family: "Nunito", system-ui, -apple-system, sans-serif;
   color-scheme: dark;
 }
 
@@ -19,11 +19,19 @@ body {
   color: var(--text);
   line-height: 1.7;
   background:
-    radial-gradient(circle at 15% 0%, #2a2145 0%, transparent 45%),
-    radial-gradient(circle at 90% 20%, #3a2431 0%, transparent 40%),
+    radial-gradient(circle at 15% 0%, #163a2b 0%, transparent 45%),
+    radial-gradient(circle at 90% 20%, #2a3a1a 0%, transparent 40%),
     var(--bg);
   background-repeat: no-repeat;
   background-attachment: fixed;
+}
+
+html {
+  font-size: 112.5%; /* 18px instead of 16px; text, padding, and cards all scale */
+}
+
+section > p {
+  max-width: none;
 }
 
 /* Neutralize any leftover Vite starter styles on #root */
@@ -37,13 +45,13 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Poppins", system-ui, sans-serif;
 }
 
 main {
-  max-width: 900px;
+  max-width: 1150px;
   margin: 0 auto;
-  padding: 3rem 1.5rem;
+  padding: 3rem 2rem;
 }
 
 section {
@@ -114,7 +122,7 @@ h2 {
   background: var(--card);
   padding: 1.25rem;
   border-radius: 12px;
-  border: 1px solid #2c2d3a;
+  border: 1px solid #26352e;
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
@@ -142,7 +150,7 @@ h2 {
 }
 
 .tags li {
-  background: #2c2540;
+  background: #1b3a2b;
   color: var(--accent);
   padding: 0.15rem 0.65rem;
   border-radius: 999px;
@@ -170,7 +178,7 @@ h2 {
 }
 
 .status {
-  background: rgba(255, 159, 122, 0.15);
+  background: rgba(244, 211, 94, 0.15);
   color: var(--warm);
   padding: 0.15rem 0.7rem;
   border-radius: 999px;
@@ -199,4 +207,79 @@ h2 {
     flex-direction: column;
     text-align: center;
   }
+}
+
+.playlist {
+  display: block;
+  width: 100%;
+  max-width: 660px;
+  border: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.now-playing {
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+
+.now-playing a {
+  color: var(--accent);
+}
+
+body {
+  line-height: 1.75;
+}
+
+section {
+  margin-bottom: 4.5rem;
+}
+
+section > p {
+  max-width: 72ch;
+  font-size: 1.05rem;
+}
+
+h2 {
+  margin: 0 0 1.25rem -0.3rem;
+  padding: 0 0.3rem;
+  line-height: 1.35;
+  background: linear-gradient(transparent 65%, rgba(110, 231, 154, 0.35) 65%);
+}
+
+.grid {
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 1.5rem;
+}
+
+.tagline {
+  text-wrap: balance; /* stops "work." from sitting alone on its own line */
+}
+
+main section > p {
+  max-width: none !important;
+  width: 100%;
+}
+
+main {
+  width: 92%;
+  max-width: 1500px;
+  padding: 3rem 0;
+}
+
+section > p {
+  max-width: none;
+}
+
+.playlist {
+  max-width: 100%;
+}
+
+.about-text {
+  font-size: 1.25rem;
+  line-height: 1.8;
 }
