@@ -6,10 +6,10 @@ function Navbar(){
             </h1>
 
             <div className = " flex gap-6">
-                <a href="#about" className = "text-gray-400 hover:text-indigo-400 transition duration-300">About</a>
-                <a href="#interests" className = "text-gray-400 hover:text-indigo-400 transition duration-300">Interests</a>
-                <a href="#skills" className = "text-gray-400 hover:text-indigo-400 transition duration-300">Skills</a>
-                <a href="projects" className = "text-gray-400 hover:text-indigo-400 transition duration-300">Projects</a>
+                <a href="#about" className = "text-gray-400 hover:text-white transition duration-300">About</a>
+                <a href="#interests" className = "text-gray-400 hover:text-white transition duration-300">Interests</a>
+                <a href="#skills" className = "text-gray-400 hover:text-white transition duration-300">Skills</a>
+                <a href="projects" className = "text-gray-400 hover:text-white transition duration-300">Projects</a>
 
             </div>
         </nav>

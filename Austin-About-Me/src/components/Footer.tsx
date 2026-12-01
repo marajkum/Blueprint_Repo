@@ -8,7 +8,7 @@ function Footer() {
                     href="https://www.linkedin.com/in/austin-eng/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-gray-400 hover:text-indigo-400 transition"
+                    className="text-gray-400 hover:text-white transition"
                 >
                     LinkedIn
                 </a>
@@ -17,7 +17,7 @@ function Footer() {
                     href="https://github.com/Austin-ctrl"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-gray-400 hover:text-indigo-400 transition"
+                    className="text-gray-400 hover:text-white transition"
                 >
                     GitHub
                 </a>
@@ -26,7 +26,7 @@ function Footer() {
                     href="https://www.instagram.com/asudeneng/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-gray-400 hover:text-indigo-400 transition"
+                    className="text-gray-400 hover:white transition"
                 >
                     Instagram
                 </a>

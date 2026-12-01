@@ -3,7 +3,7 @@ function Projects() {
     return (
         <section
             id="projects"
-            className="max-w-6xl mx-auto px-8 py-16 border-t border-slate-800"
+            className="max-w-6xl mx-auto px-8 py-16 border-t border-white/20"
         >
             <h2 className="text-3xl font-bold mb-8">
                 My Projects
@@ -15,7 +15,7 @@ function Projects() {
                     <h3 className="text-xl font-bold">
                         Physics Simulator
                     </h3>
-                    <p className="text-indigo-400">
+                    <p className="text-white">
                         Python
                     </p>
                     <p className="text-gray-400 mb-2">
@@ -26,7 +26,7 @@ function Projects() {
                         href="https://github.com/Austin-ctrl/Nov1-Deliverable"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-indigo-400 hover:text-white transition"
+                        className="text-white hover:text-white transition"
                     >
                         View on GitHub →
                     </a>
@@ -36,7 +36,7 @@ function Projects() {
                     <h3 className="text-xl font-bold">
                         Capture-the-Flag Pacman AI
                     </h3>
-                    <p className="text-indigo-400">
+                    <p className="text-white">
                         Python, Pacai Framework
                     </p>
                     <p className="text-gray-400">
@@ -49,7 +49,7 @@ function Projects() {
                     <h3 className="text-xl font-bold">
                         Pong Game
                     </h3>
-                    <p className="text-indigo-400">
+                    <p className="text-white">
                         HTML, CSS, JavaScript
                     </p>
                     <p className="text-gray-400 mb-2">
@@ -61,7 +61,7 @@ function Projects() {
                         href="https://github.com/Austin-ctrl/Pong-Game"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-indigo-400 hover:text-white transition"
+                        className="white hover:text-white transition"
                     >
                         View on GitHub →
                     </a>

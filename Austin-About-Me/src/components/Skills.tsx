@@ -57,7 +57,7 @@ function Skills() {
                             {category.skills.map((skill) => (
                                 <span
                                     key={skill}
-                                    className="bg-indigo-900 text-indigo-200 px-4 py-2 rounded-lg"
+                                    className="bg-white/20 text-white px-4 py-2 rounded-lg"
                                 >
                                     {skill}
                                 </span>
